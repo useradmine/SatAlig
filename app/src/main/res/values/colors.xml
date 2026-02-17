@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- SatAlign Pro Palette -->
+    <color name="primary_dark_blue">#001B3D</color>
+    <color name="primary_blue">#0D47A1</color>
+    <color name="primary_blue_light">#1A3B5D</color>
+    <color name="signal_green">#00C853</color>
+    <color name="signal_red">#D50000</color>
+    <color name="signal_yellow">#FFD600</color>
+    <color name="on_primary_white">#FFFFFF</color>
+    <color name="background_dark">#000E1F</color>
+    <color name="surface_dark">#001B3D</color>
+    <color name="text_grey">#B0BEC5</color>
+    <color name="input_stroke">#1A3B5D</color>
+    <color name="gold">#FFD700</color>
+</resources>

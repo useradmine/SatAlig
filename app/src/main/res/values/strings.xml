@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">SatAlign Solutions</string>
+    <string name="select_satellite">Sélectionnez un satellite</string>
+    <string name="azimuth">Azimut</string>
+    <string name="elevation">Élévation</string>
+    <string name="lnb_skew">Skew LNB</string>
+    <string name="signal_quality">Qualité du signal</string>
+    <string name="aligned">Satellite Aligné!</string>
+    <string name="near_alignment">Proche! Ajustez légèrement</string>
+    <string name="far_alignment">Alignement en cours...</string>
+    <string name="idle">Sélectionnez un satellite</string>
+    <string name="save_success">Alignement sauvegardé!</string>
+    <string name="error_location">Erreur de localisation</string>
+    <string name="error_sensors">Capteurs non disponibles</string>
+</resources>
